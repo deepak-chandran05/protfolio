@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background: color #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+body{
+    background-color:lightskyblue;
+margin: 20px;
+}
+section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: rgb(139, 156, 192);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);    
+
+}
